@@ -1,0 +1,40 @@
+{
+  "agent_name": "Email Support Agent",
+  "agent_id": "699c0e9233daa84f78f45b19",
+  "description": "Fetches incoming support emails from Gmail, resolves common issues (order status, FAQs, returns) using the knowledge base, replies directly via Gmail, and flags complex/sensitive issues for human escalation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "total_processed": "number",
+    "resolved_count": "number",
+    "escalated_count": "number",
+    "emails": [
+      {
+        "sender": "string",
+        "subject": "string",
+        "category": "string",
+        "status": "string",
+        "reply_sent": "string",
+        "escalation_reason": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summary": "Overall summary of email processing results",
+    "total_processed": 0,
+    "resolved_count": 0,
+    "escalated_count": 0,
+    "emails": [
+      {
+        "sender": "sample string",
+        "subject": "sample string",
+        "category": "sample string",
+        "status": "sample string",
+        "reply_sent": "sample string",
+        "escalation_reason": "sample string"
+      }
+    ]
+  }
+}

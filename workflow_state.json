@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "email_support_agent": {
+      "agent_id": "699c0e9233daa84f78f45b19",
+      "name": "Email Support Agent"
+    },
+    "chat_support_agent": {
+      "agent_id": "699c0e6e33daa84f78f45b16",
+      "name": "Chat Support Agent"
+    },
+    "twitter_support_agent": {
+      "agent_id": "699c0e937f7b28da0b8f8113",
+      "name": "Twitter Support Agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699c0e3ee9e49857cb77c85d",
+    "rag_name": "omniservecompanyknowledgebasei76a"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "Twitter Support Agent",
+  "agent_id": "699c0e937f7b28da0b8f8113",
+  "description": "Searches recent Twitter mentions and DMs for support queries, drafts helpful replies for common issues using the knowledge base, and flags complex or sensitive tweets for human review before responding",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "total_scanned": "number",
+    "resolved_count": "number",
+    "escalated_count": "number",
+    "tweets": [
+      {
+        "author": "string",
+        "content": "string",
+        "category": "string",
+        "sentiment": "string",
+        "status": "string",
+        "drafted_reply": "string",
+        "escalation_reason": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summary": "Overall summary of Twitter scan results",
+    "total_scanned": 0,
+    "resolved_count": 0,
+    "escalated_count": 0,
+    "tweets": [
+      {
+        "author": "sample string",
+        "content": "sample string",
+        "category": "sample string",
+        "sentiment": "sample string",
+        "status": "sample string",
+        "drafted_reply": "sample string",
+        "escalation_reason": "sample string"
+      }
+    ]
+  }
+}

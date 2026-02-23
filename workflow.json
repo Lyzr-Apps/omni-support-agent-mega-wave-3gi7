@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Customer Inquiry",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "email_agent",
+        "type": "Agent",
+        "label": "Email Support Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c0e9233daa84f78f45b19"
+      },
+      {
+        "id": "chat_agent",
+        "type": "Agent",
+        "label": "Chat Support Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c0e6e33daa84f78f45b16"
+      },
+      {
+        "id": "twitter_agent",
+        "type": "Agent",
+        "label": "Twitter Support Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c0e937f7b28da0b8f8113"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "email_agent"
+      },
+      {
+        "source": "input_node",
+        "target": "chat_agent"
+      },
+      {
+        "source": "input_node",
+        "target": "twitter_agent"
+      }
+    ]
+  }
+}
